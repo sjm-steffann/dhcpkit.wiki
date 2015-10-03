@@ -1,16 +1,18 @@
 Project status
 ==============
 
-.. image:: https://img.shields.io/pypi/status/dhcpkit.svg
-  :target: https://pypi.python.org/pypi/dhcpkit
-
 .. image:: https://api.travis-ci.org/sjm-steffann/dhcpkit.svg
   :target: https://travis-ci.org/sjm-steffann/dhcpkit
 
 .. image:: https://coveralls.io/repos/sjm-steffann/dhcpkit/badge.svg
   :target: https://coveralls.io/github/sjm-steffann/dhcpkit
 
+|
+
 .. image:: https://img.shields.io/pypi/v/dhcpkit.svg
+  :target: https://pypi.python.org/pypi/dhcpkit
+
+.. image:: https://img.shields.io/pypi/status/dhcpkit.svg
   :target: https://pypi.python.org/pypi/dhcpkit
 
 .. image:: https://img.shields.io/pypi/l/dhcpkit.svg
